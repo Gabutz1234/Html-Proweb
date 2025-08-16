@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+ <html>
+ <head>
+ <title>Form Registrasi</title>
+ </head>
+ <body>
+ 
+ <h1>Formulir Pendaftaran Ekstrakulikuler</h1>
+ 
+ <form action="proses.php" method="POST" enctype="multipart/form-data">
+ <label for="nama">Nama Lengkap:</label><br>
+ <input type="text" id="nama" name="nama" required><br><br>
+ 
+ <label for="email">Email:</label><br>
+ <input type="email" id="email" name="email" required><br><br>
+ 
+ <label>Jenis Kelamin:</label><br>
+ <input type="radio" name="gender" value="Laki-laki" required> Laki-laki
+ <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+ 
+ <label for="kelas">Pilih Kelas:</label><br>
+ <select name="kelas" id="kelas" required>
+ <option value="">--Pilih Kelas--</option>
+ <option value="X">X</option>
+ <option value="XI">XI</option>
+ <option value="XII">XII</option>
+ </select><br><br>
+ 
+ <label for="Jurusan">Pilih Jurusan:</label><br>
+ <select name="Jurusan" id="Jurusan" required>
+ <option value="">--Pilih Jurusan--</option>
+ <option value="RPL">RPL</option>
+ <option value="TKJ">TKJ</option>
+ <option value="DKV">RPL</option>
+ </select><br><br>
+ 
+ <label>Pilihan Ekskul:</label><br>
+ <input type="checkbox" name="hobi[]" value="Futsal"> Futsal
+ <input type="checkbox" name="hobi[]" value="Voli"> Voli
+ <input type="checkbox" name="hobi[]" value="Renang"> Renang<br><br>
+ 
+ <label for="foto">Upload Foto Pribadi:</label><br>
+ <input type="file" name="foto" accept="image/*"><br><br>
+ 
+ <label for="deskripsi">Deskripsi Minat dan Bakat:</label><br>
+ <textarea name="deskripsi" id="deskripsi" rows="4" cols="40"
+required></textarea><br><br>
+ 
+ <input type="submit" value="Kirim">
+ </form>
+ 
+ </body>
+ </html>
